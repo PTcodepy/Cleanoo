@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cleanoo — Serviços de Limpeza Profissionais</title>
+  <meta name="description" content="Cleanoo — Limpeza profissional para empresas e residências. Higienização profunda, manutenção e serviços personalizados. Peça um orçamento sem compromisso." />
+  <link rel="icon" href="img/favicon.png" />
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Skip link -->
+  <a class="skip-link" href="#main">Saltar para o conteúdo</a>
+
+  <!-- Header / Navigation -->
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a class="brand" href="/" aria-label="Cleanoo — home">Cleanoo</a>
+      <nav class="nav" role="navigation" aria-label="Main navigation">
+        <button id="navToggle" aria-expanded="false" aria-controls="navList" class="nav-toggle">
+          <span class="hamburger"></span>
+          <span class="visually-hidden">Abrir menu</span>
+        </button>
+        <ul id="navList" class="nav-list">
+          <li><a href="#services" class="nav-btn">Serviços</a></li>
+          <li><a href="#about" class="nav-btn">Sobre</a></li>
+          <li><a href="#contact" class="nav-btn">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main -->
+  <main id="main">
+    <!-- Hero Section -->
+    <section class="hero" aria-label="Hero — Cleanoo">
+      <picture>
+        <source srcset="img/hero.png" type="image/png">
+        <img class="hero-img" src="img/hero.png" alt="Equipa profissional de limpeza num edificio moderno" loading="eager">
+      </picture>
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="hero-content container">
+        <h1>Serviços de Limpeza Profissionais para Empresas e Residências</h1>
+        <p class="lead">Qualidade, rapidez e total compromisso com a excelência. Cuidamos do seu espaço para que possa focar no que realmente importa.</p>
+        <div class="hero-cta">
+          <a class="btn primary" href="#contact">Soluções de Limpeza</a>
+          <a class="btn ghost" href="#services">Ver Serviços</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section services" aria-labelledby="services-title">
+      <div class="container">
+        <h2 id="services-title">Serviços de Limpeza Adaptados às Suas Necessidades</h2>
+        <p class="section-sub">Soluções para condomínios, hotéis, cafés, restaurantes, escritórios e residências.</p>
+        <ul class="service-grid" role="list">
+          <li class="service-card" data-animate>
+            <div class="media">
+              <img src="img/servico1.png" alt="Limpeza Geral" loading="lazy">
+            </div>
+            <div class="card-body">
+              <h3>Limpeza Geral</h3>
+              <p>Limpeza completa e eficiente para residências ou empresas. Mantém o ambiente higienizado e apresentável todos os dias.</p>
+            </div>
+          </li>
+          <li class="service-card" data-animate>
+            <div class="media">
+              <img src="img/servico2.png" alt="Higienização Profunda" loading="lazy">
+            </div>
+            <div class="card-body">
+              <h3>Higienização Profunda</h3>
+              <p>Desinfeção avançada com produtos profissionais. Elimina sujidade, vírus e bactérias em áreas críticas.</p>
+            </div>
+          </li>
+          <li class="service-card" data-animate>
+            <div class="media">
+              <img src="img/servico3.png" alt="Limpeza Personalizada" loading="lazy">
+            </div>
+            <div class="card-body">
+              <h3>Limpeza Personalizada</h3>
+              <p>Soluções flexíveis adaptadas ao seu espaço, horário e tipo de negócio — serviço feito à sua medida.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about" aria-labelledby="about-title">
+      <div class="container">
+        <h2 id="about-title">Porquê escolher a Cleanoo?</h2>
+        <div class="trust-grid">
+          <div class="trust-item" data-animate>
+            <h3>Profissionalismo</h3>
+            <p>Trabalhamos com rigor, discrição e horários acordados.</p>
+          </div>
+          <div class="trust-item" data-animate>
+            <h3>Qualidade</h3>
+            <p>Equipamentos e produtos de alta performance para resultados impecáveis.</p>
+          </div>
+          <div class="trust-item" data-animate>
+            <h3>Resultados</h3>
+            <p>Ambientes limpos aumentam produtividade, bem-estar e confiança dos seus clientes.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact" aria-labelledby="contact-title">
+      <div class="container narrow">
+        <h2 id="contact-title">Peça o Seu Orçamento sem Compromisso</h2>
+        <p class="section-sub">Respondo rapidamente. Envie a sua mensagem e preparo uma proposta adaptada ao seu espaço.</p>
+        <form id="contactForm" class="contact-form" novalidate>
+          <div class="form-grid">
+            <label for="name">Nome</label>
+            <input id="name" name="name" type="text" required placeholder="João Silva">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" required placeholder="exemplo@dominio.com">
+            <label for="phone">Telefone (opcional)</label>
+            <input id="phone" name="phone" type="tel" placeholder="+351 9xx xxx xxx">
+            <label for="message">Mensagem</label>
+            <textarea id="message" name="message" rows="6" required placeholder="Diga-me o tipo de serviço, local e data pretendida"></textarea>
+          </div>
+          <div class="form-actions">
+            <button type="submit" class="btn primary">Enviar Pedido</button>
+            <small class="form-note">Também atendemos por WhatsApp: <a href="https://wa.me/351900000000" target="_blank" rel="noopener">+351 900 000 000</a></small>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Cleanoo — Todos os direitos reservados.</p>
+      <nav aria-label="Footer links">
+        <a href="#services">Serviços</a>
+        <a href="#about">Sobre</a>
+        <a href="#contact">Contacto</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
